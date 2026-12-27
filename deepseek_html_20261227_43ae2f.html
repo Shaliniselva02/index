@@ -1,0 +1,2003 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Shalini Selvamani | AI Developer — Generative AI &amp; Agentic AI</title>
+  <meta name="description" content="Portfolio of Shalini Selvamani, AI Developer in Chennai, India — enterprise HRMS development, backend API integration, automation testing, and a focus on Generative AI, Agentic AI, LLMs, MCP, LangChain and LangGraph.">
+  <meta name="author" content="Shalini Selvamani">
+  <meta name="keywords" content="Shalini Selvamani, AI Developer, Generative AI, Agentic AI, LLM, MCP, LangChain, LangGraph, Python, FastAPI, REST APIs, Playwright, HRMS, Chennai">
+  <meta name="theme-color" content="#05070f">
+  <meta name="robots" content="index, follow">
+  <meta property="og:title" content="Shalini Selvamani | AI Developer">
+  <meta property="og:description" content="AI Developer with enterprise HRMS experience, backend API integration, automation testing, and a focus on Generative AI and Agentic AI.">
+  <meta property="og:type" content="website">
+  <meta name="twitter:card" content="summary">
+  <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'%3E%3Crect width='100' height='100' rx='24' fill='%2305070f'/%3E%3Ctext x='50' y='70' font-size='52' text-anchor='middle' fill='%236d8bff' font-family='Arial, sans-serif' font-weight='700'%3ESS%3C/text%3E%3C/svg%3E">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Space+Grotesk:wght@500;600;700&display=swap" rel="stylesheet">
+  <style>
+    /* ============ Base ============ */
+    :root {
+      --bg: #05070f;
+      --panel: rgba(255, 255, 255, .035);
+      --panel-strong: rgba(17, 24, 46, .82);
+      --line: rgba(255, 255, 255, .09);
+      --text: #eef2ff;
+      --muted: #9aa7c7;
+      --muted-2: #7482a6;
+      --blue: #6d8bff;
+      --violet: #a78bfa;
+      --cyan: #4fd6e8;
+      --grad: linear-gradient(120deg, #6d8bff 0%, #a78bfa 52%, #4fd6e8 100%);
+      --shadow: 0 24px 70px rgba(0, 0, 0, .45);
+    }
+
+    * { margin: 0; padding: 0; box-sizing: border-box; }
+    html { scroll-behavior: smooth; scroll-padding-top: 92px; }
+    body {
+      font-family: "Inter", system-ui, -apple-system, "Segoe UI", Arial, sans-serif;
+      background: var(--bg);
+      color: var(--text);
+      line-height: 1.65;
+      -webkit-font-smoothing: antialiased;
+      position: relative;
+    }
+    body::before {
+      content: "";
+      position: fixed;
+      inset: 0;
+      z-index: -2;
+      pointer-events: none;
+      background:
+        radial-gradient(900px 520px at 12% -8%, rgba(109, 139, 255, .17), transparent 60%),
+        radial-gradient(820px 520px at 92% 4%, rgba(167, 139, 250, .14), transparent 62%),
+        radial-gradient(760px 520px at 50% 108%, rgba(79, 214, 232, .09), transparent 64%);
+    }
+    body::after {
+      content: "";
+      position: fixed;
+      inset: 0;
+      z-index: -1;
+      pointer-events: none;
+      background-image:
+        linear-gradient(rgba(255, 255, 255, .025) 1px, transparent 1px),
+        linear-gradient(90deg, rgba(255, 255, 255, .025) 1px, transparent 1px);
+      background-size: 64px 64px;
+      -webkit-mask-image: radial-gradient(ellipse 85% 65% at 50% 0%, #000 15%, transparent 80%);
+      mask-image: radial-gradient(ellipse 85% 65% at 50% 0%, #000 15%, transparent 80%);
+    }
+    a { color: inherit; text-decoration: none; }
+    ul { list-style: none; }
+    h1, h2, h3, h4 { font-family: "Space Grotesk", "Inter", sans-serif; letter-spacing: -.02em; }
+    ::selection { background: rgba(109, 139, 255, .35); }
+    :focus-visible { outline: 2px solid var(--blue); outline-offset: 3px; border-radius: 6px; }
+
+    ::-webkit-scrollbar { width: 10px; }
+    ::-webkit-scrollbar-track { background: #05070f; }
+    ::-webkit-scrollbar-thumb { background: #1b2440; border-radius: 999px; border: 2px solid #05070f; }
+    ::-webkit-scrollbar-thumb:hover { background: #2a3864; }
+
+    .wrap { width: min(1120px, 92%); margin: 0 auto; }
+    .grad-text {
+      background: var(--grad);
+      background-size: 200% 200%;
+      -webkit-background-clip: text;
+      background-clip: text;
+      color: transparent;
+      animation: gradientShift 9s ease infinite;
+    }
+    @keyframes gradientShift {
+      0%, 100% { background-position: 0% 50%; }
+      50% { background-position: 100% 50%; }
+    }
+
+    .eyebrow {
+      display: inline-flex;
+      align-items: center;
+      gap: 10px;
+      font-size: .76rem;
+      text-transform: uppercase;
+      letter-spacing: 2.2px;
+      color: var(--cyan);
+      font-weight: 700;
+      margin-bottom: 14px;
+    }
+    .eyebrow .dot {
+      width: 7px; height: 7px; border-radius: 50%;
+      background: var(--cyan);
+      box-shadow: 0 0 12px var(--cyan);
+    }
+
+    /* ============ Header / Nav ============ */
+    .site-header {
+      position: fixed;
+      top: 0; left: 0; right: 0;
+      z-index: 100;
+      background: rgba(5, 7, 15, .72);
+      backdrop-filter: blur(16px);
+      -webkit-backdrop-filter: blur(16px);
+      border-bottom: 1px solid transparent;
+      transition: background .3s ease, border-color .3s ease;
+    }
+    .site-header.scrolled {
+      background: rgba(5, 7, 15, .9);
+      border-bottom-color: var(--line);
+    }
+    .nav {
+      position: relative;
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      height: 72px;
+      gap: 20px;
+    }
+    .brand {
+      font-family: "Space Grotesk", sans-serif;
+      font-weight: 700;
+      font-size: 1.25rem;
+      letter-spacing: -.02em;
+      color: var(--text);
+    }
+    .brand span { color: var(--cyan); }
+    .nav-links {
+      display: flex;
+      align-items: center;
+      gap: 22px;
+    }
+    .nav-links a {
+      position: relative;
+      font-size: .86rem;
+      color: var(--muted);
+      transition: color .2s ease;
+    }
+    .nav-links a:hover,
+    .nav-links a.active { color: var(--text); }
+    .nav-links a:not(.nav-cta)::after {
+      content: "";
+      position: absolute;
+      left: 0; right: 100%; bottom: -7px;
+      height: 2px;
+      border-radius: 2px;
+      background: var(--grad);
+      transition: right .25s ease;
+    }
+    .nav-links a:not(.nav-cta):hover::after,
+    .nav-links a:not(.nav-cta).active::after { right: 0; }
+    .nav-cta {
+      padding: 9px 16px;
+      border-radius: 999px;
+      border: 1px solid var(--line);
+      background: rgba(255, 255, 255, .04);
+      color: var(--text) !important;
+      font-weight: 600;
+    }
+    .nav-cta:hover {
+      border-color: var(--blue);
+      background: rgba(109, 139, 255, .14);
+    }
+    .nav-toggle {
+      display: none;
+      flex-direction: column;
+      justify-content: center;
+      align-items: center;
+      gap: 5px;
+      width: 44px; height: 44px;
+      border-radius: 12px;
+      border: 1px solid var(--line);
+      background: rgba(255, 255, 255, .04);
+      color: var(--text);
+      cursor: pointer;
+    }
+    .nav-toggle span {
+      width: 20px; height: 2px;
+      background: currentColor;
+      border-radius: 2px;
+      transition: transform .25s ease, opacity .2s ease;
+    }
+    .nav-toggle.active span:nth-child(1) { transform: translateY(7px) rotate(45deg); }
+    .nav-toggle.active span:nth-child(2) { opacity: 0; }
+    .nav-toggle.active span:nth-child(3) { transform: translateY(-7px) rotate(-45deg); }
+
+    /* ============ Buttons ============ */
+    .actions {
+      display: flex;
+      flex-wrap: wrap;
+      align-items: center;
+      gap: 12px;
+      margin-top: 28px;
+    }
+    .btn {
+      display: inline-flex;
+      align-items: center;
+      gap: 9px;
+      padding: 13px 21px;
+      border-radius: 12px;
+      font-weight: 650;
+      font-size: .92rem;
+      cursor: pointer;
+      transition: transform .2s ease, box-shadow .2s ease, background .2s ease, border-color .2s ease;
+    }
+    .btn svg { width: 18px; height: 18px; flex: 0 0 auto; }
+    .btn.primary {
+      background: var(--grad);
+      color: #05070f;
+      box-shadow: 0 10px 30px rgba(109, 139, 255, .28);
+    }
+    .btn.primary:hover {
+      transform: translateY(-2px);
+      box-shadow: 0 16px 40px rgba(109, 139, 255, .38);
+    }
+    .btn.ghost {
+      border: 1px solid var(--line);
+      background: rgba(255, 255, 255, .04);
+      color: var(--text);
+    }
+    .btn.ghost:hover {
+      border-color: var(--blue);
+      background: rgba(109, 139, 255, .12);
+      transform: translateY(-2px);
+    }
+    .icon-btn {
+      width: 44px; height: 44px;
+      display: grid;
+      place-items: center;
+      border-radius: 12px;
+      border: 1px solid var(--line);
+      background: rgba(255, 255, 255, .04);
+      color: var(--muted);
+      transition: transform .2s ease, border-color .2s ease, color .2s ease, background .2s ease;
+    }
+    .icon-btn:hover {
+      color: var(--text);
+      border-color: var(--blue);
+      background: rgba(109, 139, 255, .14);
+      transform: translateY(-2px);
+    }
+    .icon-btn svg { width: 18px; height: 18px; }
+
+    /* ============ Hero ============ */
+    .hero {
+      position: relative;
+      padding: 150px 0 88px;
+      overflow: hidden;
+    }
+    .hero::before {
+      content: "";
+      position: absolute;
+      width: 620px; height: 620px;
+      right: -180px; top: -180px;
+      background: radial-gradient(circle, rgba(109, 139, 255, .20), transparent 65%);
+      pointer-events: none;
+    }
+    .hero::after {
+      content: "";
+      position: absolute;
+      width: 540px; height: 540px;
+      left: -220px; bottom: -260px;
+      background: radial-gradient(circle, rgba(79, 214, 232, .10), transparent 65%);
+      pointer-events: none;
+    }
+    .hero-grid {
+      position: relative;
+      z-index: 1;
+      display: grid;
+      grid-template-columns: 1.12fr .88fr;
+      gap: 56px;
+      align-items: center;
+    }
+    .hero .eyebrow { margin-bottom: 22px; }
+    h1 {
+      font-size: clamp(2.65rem, 6.2vw, 4.9rem);
+      line-height: 1.02;
+      letter-spacing: -.045em;
+      margin-bottom: 16px;
+    }
+    .hero-role {
+      font-weight: 600;
+      color: #c7d2ff;
+      font-size: 1.02rem;
+      margin-bottom: 18px;
+    }
+    .lead {
+      color: var(--muted);
+      font-size: 1.03rem;
+      max-width: 620px;
+    }
+
+    .profile-card {
+      position: relative;
+      padding: 28px;
+      border-radius: 24px;
+      background: linear-gradient(160deg, rgba(20, 27, 52, .92), rgba(10, 14, 28, .92));
+      border: 1px solid var(--line);
+      box-shadow: var(--shadow);
+      overflow: hidden;
+    }
+    .profile-card::before {
+      content: "";
+      position: absolute;
+      inset: 0;
+      border-radius: inherit;
+      padding: 1px;
+      background: linear-gradient(145deg, rgba(109, 139, 255, .7), rgba(167, 139, 250, .15) 45%, rgba(79, 214, 232, .55));
+      -webkit-mask: linear-gradient(#000 0 0) content-box, linear-gradient(#000 0 0);
+      -webkit-mask-composite: xor;
+      mask: linear-gradient(#000 0 0) content-box, linear-gradient(#000 0 0);
+      mask-composite: exclude;
+      pointer-events: none;
+    }
+    .profile-card > * { position: relative; z-index: 1; }
+    .profile-top { display: flex; align-items: center; gap: 16px; }
+    .avatar {
+      width: 68px; height: 68px;
+      border-radius: 18px;
+      display: grid;
+      place-items: center;
+      font-family: "Space Grotesk", sans-serif;
+      font-weight: 700;
+      font-size: 1.5rem;
+      color: #05070f;
+      background: var(--grad);
+      box-shadow: 0 10px 30px rgba(109, 139, 255, .3);
+    }
+    .profile-top h3 { font-size: 1.15rem; margin-bottom: 2px; }
+    .profile-top p { color: var(--muted); font-size: .86rem; }
+    .status {
+      display: inline-flex;
+      align-items: center;
+      gap: 9px;
+      margin-top: 18px;
+      padding: 8px 12px;
+      border-radius: 999px;
+      border: 1px solid rgba(79, 214, 232, .25);
+      background: rgba(79, 214, 232, .08);
+      color: #b8f1f8;
+      font-size: .77rem;
+      font-weight: 600;
+    }
+    .pulse {
+      width: 8px; height: 8px;
+      border-radius: 50%;
+      background: var(--cyan);
+      box-shadow: 0 0 0 0 rgba(79, 214, 232, .55);
+      animation: pulse 2.2s infinite;
+    }
+    @keyframes pulse {
+      0% { box-shadow: 0 0 0 0 rgba(79, 214, 232, .5); }
+      70% { box-shadow: 0 0 0 8px rgba(79, 214, 232, 0); }
+      100% { box-shadow: 0 0 0 0 rgba(79, 214, 232, 0); }
+    }
+    .profile-stats {
+      display: grid;
+      grid-template-columns: repeat(3, 1fr);
+      gap: 10px;
+      margin: 22px 0;
+    }
+    .profile-stats div {
+      padding: 12px 8px;
+      border-radius: 14px;
+      background: rgba(255, 255, 255, .035);
+      border: 1px solid var(--line);
+      text-align: center;
+    }
+    .profile-stats strong {
+      display: block;
+      font-family: "Space Grotesk", sans-serif;
+      font-size: 1.12rem;
+      background: var(--grad);
+      -webkit-background-clip: text;
+      background-clip: text;
+      color: transparent;
+      line-height: 1.25;
+    }
+    .profile-stats span {
+      font-size: .66rem;
+      color: var(--muted);
+      text-transform: uppercase;
+      letter-spacing: .7px;
+    }
+    .profile-tags {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 8px;
+      margin-bottom: 22px;
+    }
+    .profile-tags span {
+      padding: 6px 10px;
+      border-radius: 999px;
+      border: 1px solid var(--line);
+      background: rgba(255, 255, 255, .03);
+      font-size: .74rem;
+      color: var(--muted);
+    }
+    .profile-links { display: flex; gap: 10px; }
+    .profile-links .icon-btn { width: 38px; height: 38px; border-radius: 10px; }
+
+    /* ============ Sections ============ */
+    .section {
+      padding: 96px 0;
+      border-top: 1px solid var(--line);
+    }
+    .section-head { max-width: 780px; margin-bottom: 42px; }
+    .section-title {
+      font-size: clamp(1.95rem, 3.4vw, 2.7rem);
+      line-height: 1.12;
+      letter-spacing: -.035em;
+      margin-bottom: 14px;
+    }
+    .section-sub { color: var(--muted); font-size: .98rem; }
+
+    /* ============ About ============ */
+    .about-grid {
+      display: grid;
+      grid-template-columns: 1.35fr .65fr;
+      gap: 36px;
+      align-items: start;
+    }
+    .about-text p { color: var(--muted); font-size: .98rem; margin-bottom: 16px; }
+    .about-text p strong { color: var(--text); font-weight: 600; }
+    .about-points {
+      display: grid;
+      grid-template-columns: repeat(2, 1fr);
+      gap: 12px;
+      margin-top: 24px;
+    }
+    .about-point {
+      padding: 16px;
+      border-radius: 14px;
+      background: var(--panel);
+      border: 1px solid var(--line);
+      transition: border-color .25s ease, transform .25s ease;
+    }
+    .about-point:hover {
+      border-color: rgba(109, 139, 255, .4);
+      transform: translateY(-2px);
+    }
+    .about-point h4 { font-size: .9rem; margin-bottom: 4px; }
+    .about-point p { font-size: .82rem; margin: 0; color: var(--muted); }
+
+    .facts-card {
+      position: sticky;
+      top: 96px;
+      padding: 26px;
+      border-radius: 20px;
+      background: linear-gradient(160deg, rgba(18, 24, 46, .85), rgba(10, 14, 28, .85));
+      border: 1px solid var(--line);
+    }
+    .facts-card h3 { font-size: 1.05rem; margin-bottom: 16px; }
+    .facts-card ul { display: flex; flex-direction: column; gap: 14px; }
+    .facts-card li {
+      display: flex;
+      flex-direction: column;
+      gap: 2px;
+      padding-bottom: 14px;
+      border-bottom: 1px solid var(--line);
+    }
+    .facts-card li:last-child { border-bottom: 0; padding-bottom: 0; }
+    .facts-card span {
+      font-size: .7rem;
+      text-transform: uppercase;
+      letter-spacing: 1.2px;
+      color: var(--cyan);
+      font-weight: 700;
+    }
+    .facts-card strong { font-size: .89rem; font-weight: 500; color: var(--text); overflow-wrap: anywhere; }
+    .facts-card a { border-bottom: 1px solid rgba(255, 255, 255, .22); }
+    .facts-card a:hover { color: var(--cyan); border-color: var(--cyan); }
+
+    /* ============ Education ============ */
+    .edu-card {
+      display: grid;
+      grid-template-columns: auto 1fr auto;
+      gap: 22px;
+      align-items: center;
+      padding: 30px;
+      border-radius: 22px;
+      background:
+        radial-gradient(520px 170px at 10% 0%, rgba(109, 139, 255, .18), transparent 70%),
+        linear-gradient(140deg, rgba(20, 27, 52, .85), rgba(10, 14, 28, .85));
+      border: 1px solid var(--line);
+    }
+    .edu-icon {
+      width: 58px; height: 58px;
+      border-radius: 16px;
+      display: grid;
+      place-items: center;
+      background: rgba(109, 139, 255, .14);
+      border: 1px solid rgba(109, 139, 255, .3);
+      color: var(--blue);
+    }
+    .edu-icon svg { width: 26px; height: 26px; }
+    .edu-main .badge {
+      display: inline-block;
+      padding: 4px 10px;
+      border-radius: 999px;
+      font-size: .68rem;
+      letter-spacing: 1px;
+      text-transform: uppercase;
+      font-weight: 700;
+      color: var(--cyan);
+      background: rgba(79, 214, 232, .1);
+      border: 1px solid rgba(79, 214, 232, .25);
+      margin-bottom: 8px;
+    }
+    .edu-main h3 { font-size: 1.35rem; margin-bottom: 4px; }
+    .edu-main p { color: var(--muted); font-size: .93rem; }
+    .edu-score {
+      text-align: center;
+      padding: 14px 20px;
+      border-radius: 16px;
+      background: rgba(255, 255, 255, .04);
+      border: 1px solid var(--line);
+    }
+    .edu-score strong {
+      display: block;
+      font-family: "Space Grotesk", sans-serif;
+      font-size: 1.8rem;
+      line-height: 1.1;
+      background: var(--grad);
+      -webkit-background-clip: text;
+      background-clip: text;
+      color: transparent;
+    }
+    .edu-score span {
+      font-size: .7rem;
+      color: var(--muted);
+      text-transform: uppercase;
+      letter-spacing: 1px;
+    }
+
+    /* ============ Skills ============ */
+    .legend {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 10px;
+      margin-top: 16px;
+    }
+    .legend .skill-tag { cursor: default; }
+    .skills-grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(310px, 1fr));
+      gap: 18px;
+    }
+    .skill-card {
+      padding: 24px;
+      border-radius: 18px;
+      background: var(--panel);
+      border: 1px solid var(--line);
+      transition: border-color .25s ease, transform .25s ease, background .25s ease;
+    }
+    .skill-card:hover {
+      border-color: rgba(109, 139, 255, .45);
+      transform: translateY(-3px);
+      background: rgba(255, 255, 255, .045);
+    }
+    .skill-card-head {
+      display: flex;
+      align-items: center;
+      gap: 12px;
+      margin-bottom: 16px;
+    }
+    .skill-icon {
+      width: 40px; height: 40px;
+      border-radius: 11px;
+      display: grid;
+      place-items: center;
+      background: rgba(109, 139, 255, .1);
+      border: 1px solid rgba(109, 139, 255, .22);
+      color: var(--blue);
+      flex: 0 0 auto;
+    }
+    .skill-icon svg { width: 20px; height: 20px; }
+    .skill-card h3 { font-size: 1.02rem; }
+    .skill-tags { display: flex; flex-wrap: wrap; gap: 8px; }
+    .skill-tag {
+      display: inline-flex;
+      align-items: center;
+      gap: 7px;
+      padding: 7px 11px;
+      border-radius: 999px;
+      font-size: .76rem;
+      border: 1px solid var(--line);
+      background: rgba(255, 255, 255, .03);
+      color: var(--muted);
+      transition: transform .2s ease, border-color .2s ease, color .2s ease;
+      cursor: default;
+    }
+    .skill-tag::before {
+      content: "";
+      width: 6px; height: 6px;
+      border-radius: 50%;
+      background: var(--cyan);
+      flex: 0 0 auto;
+    }
+    .skill-tag.core {
+      color: var(--text);
+      background: rgba(109, 139, 255, .08);
+      border-color: rgba(109, 139, 255, .3);
+    }
+    .skill-tag.learn {
+      border-style: dashed;
+    }
+    .skill-tag.learn::before {
+      background: transparent;
+      border: 1px solid var(--muted);
+    }
+    .skill-tag:hover {
+      transform: translateY(-2px);
+      color: var(--text);
+      border-color: rgba(109, 139, 255, .45);
+    }
+
+    /* ============ Experience ============ */
+    .timeline {
+      position: relative;
+      display: flex;
+      flex-direction: column;
+      gap: 24px;
+      padding-left: 30px;
+    }
+    .timeline::before {
+      content: "";
+      position: absolute;
+      left: 0; top: 10px; bottom: 10px;
+      width: 2px;
+      background: linear-gradient(to bottom, var(--blue), var(--violet), transparent);
+      opacity: .6;
+    }
+    .timeline-item { position: relative; }
+    .timeline-item::before {
+      content: "";
+      position: absolute;
+      left: -36px; top: 30px;
+      width: 12px; height: 12px;
+      border-radius: 50%;
+      background: var(--bg);
+      border: 2px solid var(--blue);
+      box-shadow: 0 0 0 4px rgba(109, 139, 255, .14);
+    }
+    .exp-card {
+      padding: 28px;
+      border-radius: 20px;
+      background: var(--panel);
+      border: 1px solid var(--line);
+      transition: border-color .25s ease;
+    }
+    .exp-card:hover { border-color: rgba(109, 139, 255, .35); }
+    .exp-head {
+      display: flex;
+      justify-content: space-between;
+      gap: 20px;
+      flex-wrap: wrap;
+      margin-bottom: 18px;
+    }
+    .exp-head h3 { font-size: 1.18rem; }
+    .exp-role { color: var(--cyan); font-weight: 600; font-size: .88rem; margin-top: 2px; }
+    .exp-meta {
+      display: flex;
+      flex-direction: column;
+      align-items: flex-end;
+      gap: 4px;
+    }
+    .exp-date {
+      font-size: .75rem;
+      font-weight: 700;
+      color: var(--cyan);
+      letter-spacing: 1px;
+      text-transform: uppercase;
+    }
+    .exp-loc { font-size: .76rem; color: var(--muted); }
+    .exp-list {
+      display: grid;
+      grid-template-columns: repeat(2, 1fr);
+      gap: 10px 24px;
+    }
+    .exp-list li {
+      position: relative;
+      padding-left: 18px;
+      color: var(--muted);
+      font-size: .88rem;
+    }
+    .exp-list li::before {
+      content: "";
+      position: absolute;
+      left: 0; top: 9px;
+      width: 6px; height: 6px;
+      border-radius: 50%;
+      background: var(--blue);
+    }
+    .exp-list strong { color: var(--text); font-weight: 600; }
+
+    /* ============ Projects ============ */
+    .projects-grid {
+      display: grid;
+      grid-template-columns: repeat(2, 1fr);
+      gap: 20px;
+    }
+    .project-card {
+      position: relative;
+      display: flex;
+      flex-direction: column;
+      padding: 26px;
+      border-radius: 20px;
+      background: var(--panel);
+      border: 1px solid var(--line);
+      overflow: hidden;
+      transition: transform .25s ease, border-color .25s ease, background .25s ease;
+    }
+    .project-card::after {
+      content: "";
+      position: absolute;
+      inset: 0;
+      z-index: 0;
+      background: radial-gradient(420px 140px at 100% 0%, rgba(167, 139, 250, .12), transparent 70%);
+      opacity: 0;
+      transition: opacity .3s ease;
+      pointer-events: none;
+    }
+    .project-card:hover {
+      transform: translateY(-4px);
+      border-color: rgba(109, 139, 255, .45);
+      background: rgba(255, 255, 255, .045);
+    }
+    .project-card:hover::after { opacity: 1; }
+    .project-card > * { position: relative; z-index: 1; }
+    .project-top {
+      display: flex;
+      justify-content: space-between;
+      align-items: flex-start;
+      gap: 12px;
+      margin-bottom: 14px;
+    }
+    .project-num {
+      font-family: "Space Grotesk", sans-serif;
+      font-size: .78rem;
+      font-weight: 700;
+      color: var(--cyan);
+      letter-spacing: 1.5px;
+    }
+    .project-chip {
+      padding: 5px 10px;
+      border-radius: 999px;
+      font-size: .66rem;
+      text-transform: uppercase;
+      letter-spacing: 1px;
+      font-weight: 700;
+      color: #cfd8ff;
+      background: rgba(109, 139, 255, .1);
+      border: 1px solid rgba(109, 139, 255, .25);
+      white-space: nowrap;
+    }
+    .project-card h3 { font-size: 1.17rem; line-height: 1.25; margin-bottom: 8px; }
+    .project-desc { color: var(--muted); font-size: .89rem; margin-bottom: 14px; }
+    .project-list {
+      display: flex;
+      flex-direction: column;
+      gap: 6px;
+      margin-bottom: 16px;
+    }
+    .project-list li {
+      position: relative;
+      padding-left: 16px;
+      color: var(--muted);
+      font-size: .83rem;
+    }
+    .project-list li::before {
+      content: "";
+      position: absolute;
+      left: 0; top: 8px;
+      width: 5px; height: 5px;
+      border-radius: 50%;
+      background: var(--violet);
+    }
+    .project-note {
+      font-size: .77rem;
+      color: #b9c4e6;
+      padding: 10px 12px;
+      border-radius: 10px;
+      background: rgba(79, 214, 232, .06);
+      border: 1px solid rgba(79, 214, 232, .18);
+      margin-bottom: 14px;
+    }
+    .project-tech {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 7px;
+      margin-top: auto;
+    }
+    .project-tech span {
+      padding: 5px 9px;
+      border-radius: 8px;
+      font-size: .69rem;
+      border: 1px solid var(--line);
+      background: rgba(255, 255, 255, .03);
+      color: var(--muted);
+    }
+
+    /* ============ AI & GenAI Interests ============ */
+    .interest-grid {
+      display: grid;
+      grid-template-columns: repeat(4, 1fr);
+      gap: 16px;
+    }
+    .interest-card {
+      padding: 22px;
+      border-radius: 18px;
+      background: linear-gradient(160deg, rgba(18, 24, 46, .8), rgba(10, 14, 28, .8));
+      border: 1px solid var(--line);
+      transition: border-color .25s ease, transform .25s ease;
+    }
+    .interest-card:hover {
+      border-color: rgba(167, 139, 250, .45);
+      transform: translateY(-3px);
+    }
+    .interest-icon {
+      width: 40px; height: 40px;
+      border-radius: 11px;
+      display: grid;
+      place-items: center;
+      background: rgba(167, 139, 250, .1);
+      border: 1px solid rgba(167, 139, 250, .25);
+      color: var(--violet);
+    }
+    .interest-icon svg { width: 20px; height: 20px; }
+    .interest-card h3 { font-size: .98rem; margin: 14px 0 8px; }
+    .interest-card p { color: var(--muted); font-size: .83rem; }
+
+    /* ============ Certifications ============ */
+    .cert-grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(260px, 1fr));
+      gap: 14px;
+    }
+    .cert-card {
+      display: flex;
+      gap: 14px;
+      align-items: flex-start;
+      padding: 18px;
+      border-radius: 14px;
+      background: var(--panel);
+      border: 1px solid var(--line);
+      transition: border-color .25s ease, transform .25s ease;
+    }
+    .cert-card:hover {
+      border-color: rgba(79, 214, 232, .4);
+      transform: translateY(-2px);
+    }
+    .cert-icon {
+      flex: 0 0 auto;
+      width: 36px; height: 36px;
+      border-radius: 10px;
+      display: grid;
+      place-items: center;
+      background: rgba(79, 214, 232, .1);
+      border: 1px solid rgba(79, 214, 232, .25);
+      color: var(--cyan);
+    }
+    .cert-icon svg { width: 18px; height: 18px; }
+    .cert-card h3 { font-size: .88rem; font-weight: 600; line-height: 1.4; margin-bottom: 3px; }
+    .cert-card p { font-size: .77rem; color: var(--muted); }
+
+    /* ============ Achievements ============ */
+    .ach-grid {
+      display: grid;
+      grid-template-columns: repeat(2, 1fr);
+      gap: 16px;
+    }
+    .ach-card {
+      display: flex;
+      gap: 16px;
+      padding: 22px;
+      border-radius: 18px;
+      background: var(--panel);
+      border: 1px solid var(--line);
+      transition: border-color .25s ease, transform .25s ease;
+    }
+    .ach-card:hover {
+      border-color: rgba(255, 209, 102, .35);
+      transform: translateY(-2px);
+    }
+    .ach-icon {
+      flex: 0 0 auto;
+      width: 44px; height: 44px;
+      border-radius: 12px;
+      display: grid;
+      place-items: center;
+      background: linear-gradient(135deg, rgba(109, 139, 255, .2), rgba(167, 139, 250, .15));
+      border: 1px solid rgba(109, 139, 255, .3);
+      color: #ffd166;
+    }
+    .ach-icon svg { width: 20px; height: 20px; }
+    .ach-card h3 { font-size: .95rem; margin-bottom: 4px; }
+    .ach-card p { font-size: .82rem; color: var(--muted); }
+
+    /* ============ Contact ============ */
+    .contact-panel {
+      position: relative;
+      padding: 46px;
+      border-radius: 28px;
+      background:
+        radial-gradient(560px 240px at 100% 0%, rgba(109, 139, 255, .16), transparent 70%),
+        linear-gradient(150deg, rgba(20, 27, 52, .9), rgba(8, 11, 24, .95));
+      border: 1px solid var(--line);
+      overflow: hidden;
+    }
+    .contact-grid {
+      display: grid;
+      grid-template-columns: repeat(3, 1fr);
+      gap: 14px;
+      margin: 30px 0;
+    }
+    .contact-card {
+      display: flex;
+      align-items: center;
+      gap: 14px;
+      padding: 16px;
+      border-radius: 14px;
+      background: rgba(255, 255, 255, .04);
+      border: 1px solid var(--line);
+      transition: transform .2s ease, border-color .2s ease, background .2s ease;
+    }
+    .contact-card:hover {
+      border-color: var(--blue);
+      background: rgba(109, 139, 255, .1);
+      transform: translateY(-2px);
+    }
+    .contact-card .icon {
+      flex: 0 0 auto;
+      width: 40px; height: 40px;
+      border-radius: 10px;
+      display: grid;
+      place-items: center;
+      background: rgba(109, 139, 255, .12);
+      border: 1px solid rgba(109, 139, 255, .2);
+      color: var(--blue);
+    }
+    .contact-card .icon svg { width: 18px; height: 18px; }
+    .contact-card .label {
+      display: block;
+      font-size: .68rem;
+      text-transform: uppercase;
+      letter-spacing: 1.2px;
+      color: var(--cyan);
+      font-weight: 700;
+      margin-bottom: 2px;
+    }
+    .contact-card strong {
+      font-size: .87rem;
+      font-weight: 500;
+      overflow-wrap: anywhere;
+    }
+
+    /* ============ Footer ============ */
+    .footer {
+      padding: 34px 0;
+      border-top: 1px solid var(--line);
+      color: var(--muted);
+      font-size: .82rem;
+    }
+    .footer-inner {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      gap: 18px;
+      flex-wrap: wrap;
+    }
+    .footer-links {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 18px;
+    }
+    .footer-links a { transition: color .2s ease; }
+    .footer-links a:hover { color: var(--text); }
+
+    /* ============ Back to top ============ */
+    .to-top {
+      position: fixed;
+      right: 22px;
+      bottom: 22px;
+      z-index: 90;
+      width: 44px; height: 44px;
+      display: grid;
+      place-items: center;
+      border-radius: 12px;
+      border: 1px solid var(--line);
+      background: rgba(10, 14, 28, .9);
+      color: var(--text);
+      cursor: pointer;
+      opacity: 0;
+      visibility: hidden;
+      transform: translateY(8px);
+      transition: opacity .25s ease, transform .25s ease, visibility .25s, border-color .25s ease;
+      backdrop-filter: blur(10px);
+    }
+    .to-top.show {
+      opacity: 1;
+      visibility: visible;
+      transform: translateY(0);
+    }
+    .to-top:hover {
+      border-color: var(--blue);
+      background: rgba(109, 139, 255, .14);
+    }
+    .to-top svg { width: 18px; height: 18px; }
+
+    /* ============ Reveal animations ============ */
+    .reveal {
+      opacity: 0;
+      transform: translateY(24px);
+      transition: opacity .7s ease, transform .7s cubic-bezier(.2, .7, .2, 1);
+    }
+    .reveal.visible {
+      opacity: 1;
+      transform: none;
+    }
+
+    /* ============ Responsive ============ */
+    @media (max-width: 980px) {
+      .nav-toggle { display: flex; }
+      .nav-links {
+        position: absolute;
+        top: calc(100% + 10px);
+        left: 0; right: 0;
+        flex-direction: column;
+        align-items: stretch;
+        gap: 4px;
+        padding: 12px;
+        border-radius: 16px;
+        background: rgba(8, 11, 24, .98);
+        border: 1px solid var(--line);
+        box-shadow: 0 24px 60px rgba(0, 0, 0, .55);
+        opacity: 0;
+        visibility: hidden;
+        transform: translateY(-8px);
+        transition: opacity .22s ease, transform .22s ease, visibility .22s;
+      }
+      .nav-links.open {
+        opacity: 1;
+        visibility: visible;
+        transform: translateY(0);
+      }
+      .nav-links a {
+        padding: 11px 12px;
+        border-radius: 9px;
+        font-size: .94rem;
+      }
+      .nav-links a:not(.nav-cta)::after { display: none; }
+      .nav-links a:hover { background: rgba(255, 255, 255, .05); }
+      .nav-cta { text-align: center; margin-top: 4px; }
+
+      .hero { padding-top: 124px; }
+      .hero-grid { grid-template-columns: 1fr; gap: 42px; }
+      .profile-card { max-width: 560px; margin: 0 auto; width: 100%; }
+      .about-grid { grid-template-columns: 1fr; }
+      .facts-card { position: static; }
+      .exp-list { grid-template-columns: 1fr; }
+      .projects-grid { grid-template-columns: 1fr; }
+      .interest-grid { grid-template-columns: repeat(2, 1fr); }
+      .ach-grid { grid-template-columns: 1fr; }
+      .contact-grid { grid-template-columns: 1fr; }
+      .edu-card { grid-template-columns: auto 1fr; }
+      .edu-score {
+        grid-column: 1 / -1;
+        display: flex;
+        justify-content: center;
+        align-items: baseline;
+        gap: 8px;
+      }
+      .edu-score strong { font-size: 1.4rem; }
+    }
+
+    @media (max-width: 600px) {
+      .section { padding: 70px 0; }
+      .hero { padding: 112px 0 64px; }
+      .about-points { grid-template-columns: 1fr; }
+      .interest-grid { grid-template-columns: 1fr; }
+      .contact-panel { padding: 28px 20px; border-radius: 22px; }
+      .edu-card { padding: 22px; gap: 16px; }
+      .exp-head { flex-direction: column; }
+      .exp-meta { align-items: flex-start; }
+      .footer-inner { flex-direction: column; text-align: center; }
+      .timeline { padding-left: 22px; }
+      .timeline-item::before { left: -28px; }
+      .profile-stats { grid-template-columns: repeat(3, 1fr); gap: 8px; }
+      .profile-stats span { font-size: .6rem; }
+      .actions { gap: 10px; }
+      .btn { padding: 12px 18px; }
+    }
+
+    @media (prefers-reduced-motion: reduce) {
+      html { scroll-behavior: auto; }
+      *, *::before, *::after {
+        animation-duration: .01ms !important;
+        animation-iteration-count: 1 !important;
+        transition-duration: .01ms !important;
+      }
+      .reveal { opacity: 1; transform: none; }
+    }
+  </style>
+  <noscript>
+    <style>.reveal { opacity: 1 !important; transform: none !important; }</style>
+  </noscript>
+</head>
+<body>
+
+  <!-- Header -->
+  <header class="site-header">
+    <nav class="nav wrap" aria-label="Primary navigation">
+      <a class="brand" href="#home">Shalini<span>.</span></a>
+      <button class="nav-toggle" type="button" aria-label="Toggle navigation" aria-controls="navLinks" aria-expanded="false">
+        <span></span><span></span><span></span>
+      </button>
+      <div class="nav-links" id="navLinks">
+        <a href="#about">About</a>
+        <a href="#education">Education</a>
+        <a href="#skills">Skills</a>
+        <a href="#experience">Experience</a>
+        <a href="#projects">Projects</a>
+        <a href="#certifications">Certifications</a>
+        <a href="#contact">Contact</a>
+      </div>
+    </nav>
+  </header>
+
+  <main>
+    <!-- Hero -->
+    <section class="hero" id="home">
+      <div class="wrap hero-grid">
+        <div class="hero-content">
+          <div class="eyebrow"><span class="dot"></span>AI Developer · Chennai, India</div>
+          <h1>Shalini<br><span class="grad-text">Selvamani</span></h1>
+          <p class="hero-role">AI Developer | Generative AI | Agentic AI | Software Development</p>
+          <p class="lead">
+            AI Developer with hands-on experience contributing to the development, maintenance, testing, and automation of an HRMS enterprise application. I work across Recruiting, Task Management, Customer Support, and Letter Generation — and I’m actively growing into Generative AI, Agentic AI, and intelligent application development.
+          </p>
+          <div class="actions">
+            <a class="btn primary" href="#projects">
+              View Projects
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14"/><path d="m13 6 6 6-6 6"/></svg>
+            </a>
+            <a class="icon-btn" href="https://github.com/Shaliniselva02" target="_blank" rel="noopener noreferrer" aria-label="GitHub profile">
+              <svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12 2a10 10 0 0 0-3.16 19.49c.5.09.68-.22.68-.48v-1.7c-2.78.6-3.37-1.34-3.37-1.34-.45-1.16-1.11-1.47-1.11-1.47-.91-.62.07-.61.07-.61 1 .07 1.53 1.03 1.53 1.03.89 1.53 2.34 1.09 2.91.83.09-.65.35-1.09.63-1.34-2.22-.25-4.55-1.11-4.55-4.94 0-1.09.39-1.98 1.03-2.68-.1-.25-.45-1.27.1-2.65 0 0 .84-.27 2.75 1.02a9.56 9.56 0 0 1 5 0c1.91-1.29 2.75-1.02 2.75-1.02.55 1.38.2 2.4.1 2.65.64.7 1.03 1.59 1.03 2.68 0 3.84-2.34 4.68-4.57 4.93.36.31.68.92.68 1.85v2.74c0 .27.18.58.69.48A10 10 0 0 0 12 2Z"/></svg>
+            </a>
+            <a class="icon-btn" href="https://www.linkedin.com/in/shalini-selvamani-a83165266/" target="_blank" rel="noopener noreferrer" aria-label="LinkedIn profile">
+              <svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M6.94 8.5H3.56V20h3.38V8.5ZM5.25 3.5a1.96 1.96 0 1 0 0 3.92 1.96 1.96 0 0 0 0-3.92ZM20.44 20h-3.38v-5.9c0-1.4-.5-2.36-1.76-2.36-.96 0-1.53.65-1.78 1.28-.09.22-.11.53-.11.84V20h-3.38s.04-10.42 0-11.5h3.38v1.63c.45-.7 1.25-1.7 3.05-1.7 2.23 0 3.98 1.46 3.98 4.6V20Z"/></svg>
+            </a>
+            <a class="icon-btn" href="mailto:shaliniselva0207@gmail.com" aria-label="Email Shalini">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3" y="5" width="18" height="14" rx="2"/><path d="m3 7 9 6 9-6"/></svg>
+            </a>
+          </div>
+        </div>
+
+        <aside class="profile-card reveal" aria-label="Profile summary">
+          <div class="profile-top">
+            <div class="avatar">SS</div>
+            <div>
+              <h3>Shalini Selvamani</h3>
+              <p>AI Developer</p>
+            </div>
+          </div>
+          <div class="status"><span class="pulse"></span>Open to AI, GenAI &amp; backend opportunities</div>
+          <div class="profile-stats">
+            <div><strong>9.12</strong><span>CGPA / 10</span></div>
+            <div><strong>HRMS</strong><span>Enterprise App</span></div>
+            <div><strong>AI</strong><span>GenAI &amp; Agentic Focus</span></div>
+          </div>
+          <div class="profile-tags">
+            <span>Python</span><span>FastAPI</span><span>REST APIs</span>
+            <span>Playwright</span><span>LangChain</span><span>LangGraph</span>
+          </div>
+          <div class="profile-links">
+            <a class="icon-btn" href="https://github.com/Shaliniselva02" target="_blank" rel="noopener noreferrer" aria-label="GitHub">
+              <svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12 2a10 10 0 0 0-3.16 19.49c.5.09.68-.22.68-.48v-1.7c-2.78.6-3.37-1.34-3.37-1.34-.45-1.16-1.11-1.47-1.11-1.47-.91-.62.07-.61.07-.61 1 .07 1.53 1.03 1.53 1.03.89 1.53 2.34 1.09 2.91.83.09-.65.35-1.09.63-1.34-2.22-.25-4.55-1.11-4.55-4.94 0-1.09.39-1.98 1.03-2.68-.1-.25-.45-1.27.1-2.65 0 0 .84-.27 2.75 1.02a9.56 9.56 0 0 1 5 0c1.91-1.29 2.75-1.02 2.75-1.02.55 1.38.2 2.4.1 2.65.64.7 1.03 1.59 1.03 2.68 0 3.84-2.34 4.68-4.57 4.93.36.31.68.92.68 1.85v2.74c0 .27.18.58.69.48A10 10 0 0 0 12 2Z"/></svg>
+            </a>
+            <a class="icon-btn" href="https://www.linkedin.com/in/shalini-selvamani-a83165266/" target="_blank" rel="noopener noreferrer" aria-label="LinkedIn">
+              <svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M6.94 8.5H3.56V20h3.38V8.5ZM5.25 3.5a1.96 1.96 0 1 0 0 3.92 1.96 1.96 0 0 0 0-3.92ZM20.44 20h-3.38v-5.9c0-1.4-.5-2.36-1.76-2.36-.96 0-1.53.65-1.78 1.28-.09.22-.11.53-.11.84V20h-3.38s.04-10.42 0-11.5h3.38v1.63c.45-.7 1.25-1.7 3.05-1.7 2.23 0 3.98 1.46 3.98 4.6V20Z"/></svg>
+            </a>
+            <a class="icon-btn" href="mailto:shaliniselva0207@gmail.com" aria-label="Email">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3" y="5" width="18" height="14" rx="2"/><path d="m3 7 9 6 9-6"/></svg>
+            </a>
+          </div>
+        </aside>
+      </div>
+    </section>
+
+    <!-- About -->
+    <section id="about" class="section">
+      <div class="wrap">
+        <div class="section-head reveal">
+          <div class="eyebrow">01 — About</div>
+          <h2 class="section-title">Engineering reliable software,<br><span class="grad-text">growing into AI.</span></h2>
+          <p class="section-sub">Enterprise development experience with a clear direction toward intelligent applications.</p>
+        </div>
+
+        <div class="about-grid">
+          <div class="about-text reveal">
+            <p>
+              AI Developer with hands-on experience contributing to the <strong>development, maintenance, testing, and automation of an HRMS enterprise application</strong>. Experienced in working across Recruiting, Task Management, Customer Support, and common Letter Generation functionality.
+            </p>
+            <p>
+              Contributed to <strong>backend API development, business logic implementation, AI-based recruiting workflows, integration between services, bug fixing, functional validation, and regression testing</strong>.
+            </p>
+            <p>
+              Interested in developing intelligent software solutions using <strong>Generative AI, Large Language Models, Agentic AI, MCP, and AI application frameworks</strong>.
+            </p>
+
+            <div class="about-points">
+              <div class="about-point">
+                <h4>Enterprise HRMS</h4>
+                <p>Module development across Recruiting, Task Management, Support &amp; Letter Generation.</p>
+              </div>
+              <div class="about-point">
+                <h4>Backend &amp; APIs</h4>
+                <p>REST API integration between Java services and Python-based AI APIs.</p>
+              </div>
+              <div class="about-point">
+                <h4>Quality &amp; Automation</h4>
+                <p>Playwright automation, unit, functional, regression testing and debugging.</p>
+              </div>
+              <div class="about-point">
+                <h4>AI Direction</h4>
+                <p>Generative AI, Agentic AI, LLMs, MCP, LangChain and LangGraph.</p>
+              </div>
+            </div>
+          </div>
+
+          <aside class="facts-card reveal">
+            <h3>Quick facts</h3>
+            <ul>
+              <li><span>Location</span><strong>Chennai, Tamil Nadu, India</strong></li>
+              <li><span>Education</span><strong>B.Tech AI &amp; Data Science — CGPA 9.12/10</strong></li>
+              <li><span>Current Role</span><strong>AI Developer — iCore Software Systems Pvt. Ltd.</strong></li>
+              <li><span>Focus</span><strong>Generative AI · Agentic AI · Software Development</strong></li>
+              <li><span>Email</span><strong><a href="mailto:shaliniselva0207@gmail.com">shaliniselva0207@gmail.com</a></strong></li>
+            </ul>
+          </aside>
+        </div>
+      </div>
+    </section>
+
+    <!-- Education -->
+    <section id="education" class="section">
+      <div class="wrap">
+        <div class="section-head reveal">
+          <div class="eyebrow">02 — Education</div>
+          <h2 class="section-title">Academic foundation</h2>
+        </div>
+
+        <article class="edu-card reveal">
+          <div class="edu-icon">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+              <path d="m2 9 10-5 10 5-10 5L2 9Z"/><path d="M6 11.5V16c0 1.5 2.5 3 6 3s6-1.5 6-3v-4.5"/><path d="M22 9v6"/>
+            </svg>
+          </div>
+          <div class="edu-main">
+            <span class="badge">B.Tech</span>
+            <h3>Artificial Intelligence and Data Science</h3>
+            <p>E.G.S. Pillay Engineering College (Autonomous), Nagapattinam, Tamil Nadu</p>
+          </div>
+          <div class="edu-score">
+            <strong>9.12</strong>
+            <span>CGPA / 10</span>
+          </div>
+        </article>
+      </div>
+    </section>
+
+    <!-- Skills -->
+    <section id="skills" class="section">
+      <div class="wrap">
+        <div class="section-head reveal">
+          <div class="eyebrow">03 — Technical Skills</div>
+          <h2 class="section-title">Tools &amp; technologies</h2>
+          <p class="section-sub">A transparent snapshot of hands-on experience and the areas I’m actively developing.</p>
+          <div class="legend">
+            <span class="skill-tag core">Hands-on / project experience</span>
+            <span class="skill-tag learn">Learning / academic focus</span>
+          </div>
+        </div>
+
+        <div class="skills-grid" data-stagger>
+          <!-- Programming -->
+          <article class="skill-card reveal">
+            <div class="skill-card-head">
+              <div class="skill-icon">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                  <path d="M8 6 3 12l5 6"/><path d="m16 6 5 6-5 6"/><path d="m14 4-4 16"/>
+                </svg>
+              </div>
+              <h3>Programming</h3>
+            </div>
+            <div class="skill-tags">
+              <span class="skill-tag core">Python</span>
+              <span class="skill-tag core">SQL</span>
+              <span class="skill-tag learn">Java — Foundational Knowledge</span>
+            </div>
+          </article>
+
+          <!-- AI -->
+          <article class="skill-card reveal">
+            <div class="skill-card-head">
+              <div class="skill-icon">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                  <rect x="6" y="6" width="12" height="12" rx="2"/><path d="M9 2v4M15 2v4M9 18v4M15 18v4M2 9h4M2 15h4M18 9h4M18 15h4"/><path d="M10 10h4v4h-4z"/>
+                </svg>
+              </div>
+              <h3>Artificial Intelligence</h3>
+            </div>
+            <div class="skill-tags">
+              <span class="skill-tag core">Artificial Intelligence</span>
+              <span class="skill-tag learn">Machine Learning</span>
+              <span class="skill-tag learn">Deep Learning</span>
+              <span class="skill-tag learn">TensorFlow</span>
+              <span class="skill-tag learn">Scikit-learn</span>
+            </div>
+          </article>
+
+          <!-- Generative AI -->
+          <article class="skill-card reveal">
+            <div class="skill-card-head">
+              <div class="skill-icon">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                  <path d="m12 3 1.7 4.6L18.3 9.3l-4.6 1.7L12 15.6l-1.7-4.6L5.7 9.3l4.6-1.7L12 3Z"/>
+                  <path d="m18.5 15 .8 2.2 2.2.8-2.2.8-.8 2.2-.8-2.2-2.2-.8 2.2-.8.8-2.2Z"/>
+                </svg>
+              </div>
+              <h3>Generative AI</h3>
+            </div>
+            <div class="skill-tags">
+              <span class="skill-tag learn">Generative AI</span>
+              <span class="skill-tag learn">Large Language Models</span>
+              <span class="skill-tag learn">GPT Models</span>
+              <span class="skill-tag learn">Google Gemini</span>
+              <span class="skill-tag core">NL2SQL Concepts</span>
+              <span class="skill-tag learn">RAG and Embeddings</span>
+            </div>
+          </article>
+
+          <!-- Agentic AI -->
+          <article class="skill-card reveal">
+            <div class="skill-card-head">
+              <div class="skill-icon">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                  <rect x="4" y="7" width="16" height="12" rx="3"/><path d="M12 3v4"/>
+                  <circle cx="9" cy="13" r="1"/><circle cx="15" cy="13" r="1"/><path d="M9 17h6"/>
+                </svg>
+              </div>
+              <h3>Agentic AI</h3>
+            </div>
+            <div class="skill-tags">
+              <span class="skill-tag core">Agentic AI</span>
+              <span class="skill-tag core">AI Agents</span>
+              <span class="skill-tag learn">MCP</span>
+              <span class="skill-tag learn">LangChain</span>
+              <span class="skill-tag learn">LangGraph</span>
+            </div>
+          </article>
+
+          <!-- Backend -->
+          <article class="skill-card reveal">
+            <div class="skill-card-head">
+              <div class="skill-icon">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                  <rect x="3" y="4" width="18" height="7" rx="2"/><rect x="3" y="13" width="18" height="7" rx="2"/>
+                  <path d="M7 7.5h.01M7 16.5h.01M11 7.5h4M11 16.5h4"/>
+                </svg>
+              </div>
+              <h3>Backend Development</h3>
+            </div>
+            <div class="skill-tags">
+              <span class="skill-tag core">REST API Development</span>
+              <span class="skill-tag core">FastAPI</span>
+              <span class="skill-tag learn">Spring Boot</span>
+              <span class="skill-tag core">Business Logic Implementation</span>
+              <span class="skill-tag core">MySQL</span>
+            </div>
+          </article>
+
+          <!-- Testing -->
+          <article class="skill-card reveal">
+            <div class="skill-card-head">
+              <div class="skill-icon">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                  <path d="M12 3 5 6v6c0 4.5 3 7.5 7 9 4-1.5 7-4.5 7-9V6l-7-3Z"/><path d="m9 12 2 2 4-4"/>
+                </svg>
+              </div>
+              <h3>Software Testing</h3>
+            </div>
+            <div class="skill-tags">
+              <span class="skill-tag core">Playwright</span>
+              <span class="skill-tag core">UI Automation</span>
+              <span class="skill-tag core">Manual Testing</span>
+              <span class="skill-tag core">Functional Testing</span>
+              <span class="skill-tag core">Regression Testing</span>
+              <span class="skill-tag core">Unit Testing</span>
+              <span class="skill-tag core">Debugging</span>
+              <span class="skill-tag core">Defect Identification and Validation</span>
+            </div>
+          </article>
+
+          <!-- Data Analytics -->
+          <article class="skill-card reveal">
+            <div class="skill-card-head">
+              <div class="skill-icon">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                  <path d="M4 20V10M10 20V4M16 20v-7"/><path d="M2 20h20"/>
+                </svg>
+              </div>
+              <h3>Data Analytics</h3>
+            </div>
+            <div class="skill-tags">
+              <span class="skill-tag core">SQL</span>
+              <span class="skill-tag learn">Microsoft Excel</span>
+              <span class="skill-tag learn">Power BI</span>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- Experience -->
+    <section id="experience" class="section">
+      <div class="wrap">
+        <div class="section-head reveal">
+          <div class="eyebrow">04 — Experience</div>
+          <h2 class="section-title">Professional experience</h2>
+          <p class="section-sub">Enterprise software development, AI-based workflows, integration, automation, and quality validation.</p>
+        </div>
+
+        <div class="timeline">
+          <div class="timeline-item reveal">
+            <article class="exp-card">
+              <div class="exp-head">
+                <div>
+                  <h3>iCore Software Systems Pvt. Ltd.</h3>
+                  <div class="exp-role">AI Developer</div>
+                </div>
+                <div class="exp-meta">
+                  <span class="exp-date">Present</span>
+                  <span class="exp-loc">Chennai, India</span>
+                </div>
+              </div>
+              <ul class="exp-list">
+                <li><strong>HRMS Enterprise Application</strong> — development and maintenance of application features.</li>
+                <li><strong>Recruiting Module</strong> — agent-based recruitment functionality and workflow support.</li>
+                <li><strong>Common Letter Generation Engine</strong> — development and integration across HRMS modules.</li>
+                <li><strong>Task Management</strong> — module development, API integration, workflow validation, and automation.</li>
+                <li><strong>Customer Support</strong> — support module development and testing.</li>
+                <li><strong>Backend REST APIs</strong> — integration between Java services and Python-based AI APIs.</li>
+                <li><strong>Business Logic</strong> — implementation and database-backed application functionality.</li>
+                <li><strong>Debugging &amp; Defects</strong> — investigation, debugging, defect resolution, and regression validation.</li>
+                <li><strong>Automation</strong> — Playwright automation development and maintenance.</li>
+                <li><strong>Testing</strong> — unit testing, functional testing, and validation of application features.</li>
+                <li><strong>Analysis &amp; Documentation</strong> — requirement analysis, architecture documentation, technical flow analysis, and implementation support.</li>
+              </ul>
+            </article>
+          </div>
+
+          <div class="timeline-item reveal">
+            <article class="exp-card">
+              <div class="exp-head">
+                <div>
+                  <h3>Lavendel Consulting</h3>
+                  <div class="exp-role">AI Innovation Project Intern</div>
+                </div>
+                <div class="exp-meta">
+                  <span class="exp-date">3 Months</span>
+                </div>
+              </div>
+              <ul class="exp-list">
+                <li>Cross-platform mobile application development using <strong>Flutter and Dart</strong>.</li>
+                <li>Contribution to <strong>AI innovation project</strong> activities.</li>
+                <li>Mobile application implementation and development support.</li>
+              </ul>
+            </article>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Projects -->
+    <section id="projects" class="section">
+      <div class="wrap">
+        <div class="section-head reveal">
+          <div class="eyebrow">05 — Featured Projects</div>
+          <h2 class="section-title">Selected work &amp; contributions</h2>
+          <p class="section-sub">Detailed project work across enterprise HRMS modules and AI-focused initiatives.</p>
+        </div>
+
+        <div class="projects-grid" data-stagger>
+          <!-- Project 1 -->
+          <article class="project-card reveal">
+            <div class="project-top">
+              <span class="project-num">01</span>
+              <span class="project-chip">Agentic AI</span>
+            </div>
+            <h3>Agent-Based AI Recruiting System</h3>
+            <p class="project-desc">An AI-powered recruiting module designed to support recruitment workflows through agent-based functionality inside an enterprise HRMS platform.</p>
+            <ul class="project-list">
+              <li>AI agent-based recruitment workflows within the HRMS recruiting module.</li>
+              <li>Integration with existing application services and UI workflows.</li>
+              <li>Backend API integration and workflow implementation.</li>
+              <li>Intelligent automation of recruitment-related activities.</li>
+              <li>Service integration using Python and REST APIs.</li>
+            </ul>
+            <div class="project-tech">
+              <span>AI</span><span>Agentic AI</span><span>Python</span><span>REST APIs</span><span>LLM Concepts</span><span>Backend Integration</span>
+            </div>
+          </article>
+
+          <!-- Project 2 -->
+          <article class="project-card reveal">
+            <div class="project-top">
+              <span class="project-num">02</span>
+              <span class="project-chip">Backend Engine</span>
+            </div>
+            <h3>Common Letter Generation Engine</h3>
+            <p class="project-desc">A reusable letter-generation engine developed as a common capability for multiple HRMS modules, reusing existing offer-letter generation functionality.</p>
+            <ul class="project-list">
+              <li>Common generation logic for different employee and recruiting letters.</li>
+              <li>Template-based document generation.</li>
+              <li>Input data and letter type passed through API requests.</li>
+              <li>Python-based generation APIs integrated with Java services.</li>
+              <li>REST API-based architecture, with APIs validated using Postman.</li>
+              <li>Generated document handling and storage integration (AWS S3).</li>
+              <li>Integration with respective module UI workflows.</li>
+              <li>Avoids duplicate letter-generation logic across modules.</li>
+            </ul>
+            <p class="project-note">Why common logic: one validated generation path keeps document output consistent, reduces duplicate code, and lets multiple HRMS modules reuse the same capability.</p>
+            <div class="project-tech">
+              <span>Python</span><span>FastAPI</span><span>REST APIs</span><span>Java Service Integration</span><span>Template-Based Document Generation</span><span>AWS S3</span>
+            </div>
+          </article>
+
+          <!-- Project 3 -->
+          <article class="project-card reveal">
+            <div class="project-top">
+              <span class="project-num">03</span>
+              <span class="project-chip">Enterprise Module</span>
+            </div>
+            <h3>Task Management Module</h3>
+            <p class="project-desc">Enterprise task management functionality within the HRMS application.</p>
+            <ul class="project-list">
+              <li>Task-related workflow implementation and maintenance.</li>
+              <li>API integration and business logic.</li>
+              <li>Task status updates and user workflow validation.</li>
+              <li>UI automation using Playwright.</li>
+              <li>Functional and regression testing.</li>
+              <li>Bug fixing and validation.</li>
+            </ul>
+            <div class="project-tech">
+              <span>REST APIs</span><span>Java</span><span>SQL</span><span>Playwright</span><span>Enterprise Application Development</span>
+            </div>
+          </article>
+
+          <!-- Project 4 -->
+          <article class="project-card reveal">
+            <div class="project-top">
+              <span class="project-num">04</span>
+              <span class="project-chip">Enterprise Module</span>
+            </div>
+            <h3>Customer Support Module</h3>
+            <p class="project-desc">Development, maintenance, and validation of customer support workflows in the HRMS platform.</p>
+            <ul class="project-list">
+              <li>Support module functionality and user workflows.</li>
+              <li>Backend and UI integration.</li>
+              <li>Requirement analysis.</li>
+              <li>Functional validation.</li>
+              <li>Defect investigation and bug fixing.</li>
+            </ul>
+            <div class="project-tech">
+              <span>REST APIs</span><span>Java</span><span>SQL</span><span>Enterprise Application Development</span>
+            </div>
+          </article>
+
+          <!-- Project 5 -->
+          <article class="project-card reveal">
+            <div class="project-top">
+              <span class="project-num">05</span>
+              <span class="project-chip">Generative AI</span>
+            </div>
+            <h3>Transformer-Based Generative AI Solution for NL2SQL</h3>
+            <p class="project-desc">A Generative AI solution that allows users to retrieve database information by asking questions in natural language instead of writing SQL queries manually.</p>
+            <ul class="project-list">
+              <li>Natural language understanding of user questions.</li>
+              <li>Transformation of user questions into SQL queries.</li>
+              <li>Transformer-based language model concepts.</li>
+              <li>Database querying using generated SQL.</li>
+              <li>Simplifying database access for users without advanced SQL knowledge.</li>
+            </ul>
+            <p class="project-note">Scope: NL2SQL concept and core natural-language-to-SQL generation flow; broader query coverage and production hardening remain future scope.</p>
+            <div class="project-tech">
+              <span>Generative AI</span><span>NLP</span><span>Transformers</span><span>LLMs</span><span>SQL</span><span>Database Querying</span>
+            </div>
+          </article>
+
+          <!-- Project 6 -->
+          <article class="project-card reveal">
+            <div class="project-top">
+              <span class="project-num">06</span>
+              <span class="project-chip">AI Bot</span>
+            </div>
+            <h3>AI Chatbot / Bot Development</h3>
+            <p class="project-desc">AI-based conversational bot project focused on bot functionality, conversational flow, and API integration for AI-driven interactions.</p>
+            <ul class="project-list">
+              <li>Bot functionality development.</li>
+              <li>API integration for connecting bot logic with backend services.</li>
+              <li>Conversational interaction for AI-based use cases.</li>
+            </ul>
+            <div class="project-tech">
+              <span>Python</span><span>REST APIs</span><span>AI</span><span>Bot Development</span>
+            </div>
+          </article>
+
+          <!-- Project 7 -->
+          <article class="project-card reveal">
+            <div class="project-top">
+              <span class="project-num">07</span>
+              <span class="project-chip">Engineering</span>
+            </div>
+            <h3>Bug Fixing &amp; Debugging</h3>
+            <p class="project-desc">Practical software engineering contribution focused on investigating application defects and improving stability and correctness across the HRMS platform.</p>
+            <ul class="project-list">
+              <li>Investigating application defects.</li>
+              <li>Tracing issues across UI, backend, APIs, and databases.</li>
+              <li>Identifying root causes.</li>
+              <li>Implementing bug fixes and validating corrections.</li>
+              <li>Running regression tests.</li>
+              <li>Debugging automation failures.</li>
+              <li>Improving application stability and correctness.</li>
+            </ul>
+            <p class="project-note">Presented as an engineering contribution — debugging and defect resolution across modules.</p>
+            <div class="project-tech">
+              <span>Debugging</span><span>Root Cause Analysis</span><span>REST APIs</span><span>SQL</span><span>Playwright</span><span>Enterprise Application</span>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- AI & GenAI Interests -->
+    <section id="interests" class="section">
+      <div class="wrap">
+        <div class="section-head reveal">
+          <div class="eyebrow">06 — AI &amp; GenAI Interests</div>
+          <h2 class="section-title">Areas I’m actively <span class="grad-text">building toward.</span></h2>
+          <p class="section-sub">Interested in developing intelligent software solutions using Generative AI, Large Language Models, Agentic AI, MCP, and AI application frameworks.</p>
+        </div>
+
+        <div class="interest-grid" data-stagger>
+          <article class="interest-card reveal">
+            <div class="interest-icon">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                <path d="m12 3 1.7 4.6L18.3 9.3l-4.6 1.7L12 15.6l-1.7-4.6L5.7 9.3l4.6-1.7L12 3Z"/>
+                <path d="m18.5 15 .8 2.2 2.2.8-2.2.8-.8 2.2-.8-2.2-2.2-.8 2.2-.8.8-2.2Z"/>
+              </svg>
+            </div>
+            <h3>Generative AI &amp; LLMs</h3>
+            <p>GPT models, Google Gemini, prompt-driven applications, RAG and embeddings.</p>
+          </article>
+
+          <article class="interest-card reveal">
+            <div class="interest-icon">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                <rect x="4" y="7" width="16" height="12" rx="3"/><path d="M12 3v4"/>
+                <circle cx="9" cy="13" r="1"/><circle cx="15" cy="13" r="1"/><path d="M9 17h6"/>
+              </svg>
+            </div>
+            <h3>Agentic AI &amp; MCP</h3>
+            <p>AI agents, Model Context Protocol, tool-based workflows, LangChain and LangGraph.</p>
+          </article>
+
+          <article class="interest-card reveal">
+            <div class="interest-icon">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                <rect x="6" y="6" width="12" height="12" rx="2"/><path d="M9 2v4M15 2v4M9 18v4M15 18v4M2 9h4M2 15h4M18 9h4M18 15h4"/><path d="M10 10h4v4h-4z"/>
+              </svg>
+            </div>
+            <h3>Machine Learning &amp; Deep Learning</h3>
+            <p>TensorFlow, Scikit-learn, model fundamentals and applied AI concepts.</p>
+          </article>
+
+          <article class="interest-card reveal">
+            <div class="interest-icon">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                <path d="M4 20V10M10 20V4M16 20v-7"/><path d="M2 20h20"/>
+              </svg>
+            </div>
+            <h3>Data Analytics</h3>
+            <p>SQL, Microsoft Excel and Power BI — turning data into useful insight.</p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- Certifications -->
+    <section id="certifications" class="section">
+      <div class="wrap">
+        <div class="section-head reveal">
+          <div class="eyebrow">07 — Certifications</div>
+          <h2 class="section-title">Continuous learning</h2>
+        </div>
+
+        <div class="cert-grid" data-stagger>
+          <article class="cert-card reveal">
+            <div class="cert-icon">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="m8.5 12.5 2.5 2.5 4.5-5"/></svg>
+            </div>
+            <div><h3>Generative AI for Beginners</h3><p>Great Learning</p></div>
+          </article>
+
+          <article class="cert-card reveal">
+            <div class="cert-icon">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="m8.5 12.5 2.5 2.5 4.5-5"/></svg>
+            </div>
+            <div><h3>Introduction to Artificial Intelligence</h3><p>Infosys Springboard</p></div>
+          </article>
+
+          <article class="cert-card reveal">
+            <div class="cert-icon">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="m8.5 12.5 2.5 2.5 4.5-5"/></svg>
+            </div>
+            <div><h3>Introduction to Python</h3><p>Infosys Springboard</p></div>
+          </article>
+
+          <article class="cert-card reveal">
+            <div class="cert-icon">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="m8.5 12.5 2.5 2.5 4.5-5"/></svg>
+            </div>
+            <div><h3>Machine Learning Algorithm</h3><p>Infosys Springboard</p></div>
+          </article>
+
+          <article class="cert-card reveal">
+            <div class="cert-icon">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="m8.5 12.5 2.5 2.5 4.5-5"/></svg>
+            </div>
+            <div><h3>AI and Machine Learning Internship Certificate</h3><p>EduSkills</p></div>
+          </article>
+
+          <article class="cert-card reveal">
+            <div class="cert-icon">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="m8.5 12.5 2.5 2.5 4.5-5"/></svg>
+            </div>
+            <div><h3>AI Workshop</h3><p>IIT Madras</p></div>
+          </article>
+
+          <article class="cert-card reveal">
+            <div class="cert-icon">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="m8.5 12.5 2.5 2.5 4.5-5"/></svg>
+            </div>
+            <div><h3>Data Analytics Course</h3><p>Power BI · SQL · Excel</p></div>
+          </article>
+
+          <article class="cert-card reveal">
+            <div class="cert-icon">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="m8.5 12.5 2.5 2.5 4.5-5"/></svg>
+            </div>
+            <div><h3>Python Basics</h3><p>Digi Labs Level Up Program</p></div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- Achievements -->
+    <section id="achievements" class="section">
+      <div class="wrap">
+        <div class="section-head reveal">
+          <div class="eyebrow">08 — Achievements</div>
+          <h2 class="section-title">Recognition &amp; leadership</h2>
+        </div>
+
+        <div class="ach-grid" data-stagger>
+          <article class="ach-card reveal">
+            <div class="ach-icon">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m12 3 2.7 5.7 6.3.8-4.6 4.3 1.2 6.2L12 17l-5.6 3 1.2-6.2L3 9.5l6.3-.8L12 3Z"/></svg>
+            </div>
+            <div>
+              <h3>Second Prize — Paper Presentation</h3>
+              <p>Paper presentation on AI in Agriculture.</p>
+            </div>
+          </article>
+
+          <article class="ach-card reveal">
+            <div class="ach-icon">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m12 3 2.7 5.7 6.3.8-4.6 4.3 1.2 6.2L12 17l-5.6 3 1.2-6.2L3 9.5l6.3-.8L12 3Z"/></svg>
+            </div>
+            <div>
+              <h3>Pinnacle Performance Award</h3>
+              <p>E.G.S. Pillay Engineering College.</p>
+            </div>
+          </article>
+
+          <article class="ach-card reveal">
+            <div class="ach-icon">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m12 3 2.7 5.7 6.3.8-4.6 4.3 1.2 6.2L12 17l-5.6 3 1.2-6.2L3 9.5l6.3-.8L12 3Z"/></svg>
+            </div>
+            <div>
+              <h3>Organizing Committee Member</h3>
+              <p>Zen Tics Data Club.</p>
+            </div>
+          </article>
+
+          <article class="ach-card reveal">
+            <div class="ach-icon">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m12 3 2.7 5.7 6.3.8-4.6 4.3 1.2 6.2L12 17l-5.6 3 1.2-6.2L3 9.5l6.3-.8L12 3Z"/></svg>
+            </div>
+            <div>
+              <h3>Event Lead — ArtiViz-2K24</h3>
+              <p>ArtiViz-2K24.</p>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- Contact -->
+    <section id="contact" class="section">
+      <div class="wrap">
+        <div class="contact-panel reveal">
+          <div class="eyebrow">09 — Contact</div>
+          <h2 class="section-title">Let’s connect.</h2>
+          <p class="section-sub">Open to AI Developer, Generative AI, Agentic AI, and backend-focused opportunities. Based in Chennai, Tamil Nadu, India.</p>
+
+          <div class="contact-grid">
+            <a class="contact-card" href="mailto:shaliniselva0207@gmail.com" aria-label="Send email to Shalini Selvamani">
+              <div class="icon">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3" y="5" width="18" height="14" rx="2"/><path d="m3 7 9 6 9-6"/></svg>
+              </div>
+              <div>
+                <span class="label">Email</span>
+                <strong>shaliniselva0207@gmail.com</strong>
+              </div>
+            </a>
+
+            <a class="contact-card" href="https://www.linkedin.com/in/shalini-selvamani-a83165266/" target="_blank" rel="noopener noreferrer" aria-label="Open LinkedIn profile">
+              <div class="icon">
+                <svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M6.94 8.5H3.56V20h3.38V8.5ZM5.25 3.5a1.96 1.96 0 1 0 0 3.92 1.96 1.96 0 0 0 0-3.92ZM20.44 20h-3.38v-5.9c0-1.4-.5-2.36-1.76-2.36-.96 0-1.53.65-1.78 1.28-.09.22-.11.53-.11.84V20h-3.38s.04-10.42 0-11.5h3.38v1.63c.45-.7 1.25-1.7 3.05-1.7 2.23 0 3.98 1.46 3.98 4.6V20Z"/></svg>
+              </div>
+              <div>
+                <span class="label">LinkedIn</span>
+                <strong>Shalini Selvamani</strong>
+              </div>
+            </a>
+
+            <a class="contact-card" href="https://github.com/Shaliniselva02" target="_blank" rel="noopener noreferrer" aria-label="Open GitHub profile">
+              <div class="icon">
+                <svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12 2a10 10 0 0 0-3.16 19.49c.5.09.68-.22.68-.48v-1.7c-2.78.6-3.37-1.34-3.37-1.34-.45-1.16-1.11-1.47-1.11-1.47-.91-.62.07-.61.07-.61 1 .07 1.53 1.03 1.53 1.03.89 1.53 2.34 1.09 2.91.83.09-.65.35-1.09.63-1.34-2.22-.25-4.55-1.11-4.55-4.94 0-1.09.39-1.98 1.03-2.68-.1-.25-.45-1.27.1-2.65 0 0 .84-.27 2.75 1.02a9.56 9.56 0 0 1 5 0c1.91-1.29 2.75-1.02 2.75-1.02.55 1.38.2 2.4.1 2.65.64.7 1.03 1.59 1.03 2.68 0 3.84-2.34 4.68-4.57 4.93.36.31.68.92.68 1.85v2.74c0 .27.18.58.69.48A10 10 0 0 0 12 2Z"/></svg>
+              </div>
+              <div>
+                <span class="label">GitHub</span>
+                <strong>Shaliniselva02</strong>
+              </div>
+            </a>
+          </div>
+
+          <div class="actions">
+            <a class="btn primary" href="mailto:shaliniselva0207@gmail.com">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3" y="5" width="18" height="14" rx="2"/><path d="m3 7 9 6 9-6"/></svg>
+              Email me
+            </a>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- Footer -->
+  <footer class="footer">
+    <div class="wrap footer-inner">
+      <p>© <span id="year"></span> Shalini Selvamani · AI Developer · Chennai, India</p>
+      <nav class="footer-links" aria-label="Footer navigation">
+        <a href="#about">About</a>
+        <a href="#projects">Projects</a>
+        <a href="https://github.com/Shaliniselva02" target="_blank" rel="noopener noreferrer">GitHub</a>
+        <a href="https://www.linkedin.com/in/shalini-selvamani-a83165266/" target="_blank" rel="noopener noreferrer">LinkedIn</a>
+        <a href="mailto:shaliniselva0207@gmail.com">Email</a>
+      </nav>
+    </div>
+  </footer>
+
+  <button class="to-top" type="button" aria-label="Back to top">
+    <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m6 15 6-6 6 6"/></svg>
+  </button>
+
+  <script>
+    (function () {
+      const header = document.querySelector('.site-header');
+      const navToggle = document.querySelector('.nav-toggle');
+      const navMenu = document.getElementById('navLinks');
+      const navAnchors = Array.from(document.querySelectorAll('.nav-links a[href^="#"]'));
+      const sections = Array.from(document.querySelectorAll('section[id]'));
+      const toTop = document.querySelector('.to-top');
+      const yearEl = document.getElementById('year');
+
+      function highlightNav() {
+        const pos = window.scrollY + 140;
+        let currentId = 'home';
+        sections.forEach(function (sec) {
+          const top = sec.getBoundingClientRect().top + window.scrollY;
+          if (pos >= top) currentId = sec.id;
+        });
+        navAnchors.forEach(function (a) {
+          a.classList.toggle('active', a.getAttribute('href') === '#' + currentId);
+        });
+      }
+
+      function onScroll() {
+        header.classList.toggle('scrolled', window.scrollY > 8);
+        toTop.classList.toggle('show', window.scrollY > 640);
+        highlightNav();
+      }
+
+      window.addEventListener('scroll', onScroll, { passive: true });
+
+      // Mobile menu
+      navToggle.addEventListener('click', function () {
+        const isOpen = navMenu.classList.toggle('open');
+        navToggle.classList.toggle('active', isOpen);
+        navToggle.setAttribute('aria-expanded', String(isOpen));
+      });
+
+      navAnchors.forEach(function (a) {
+        a.addEventListener('click', function () {
+          navMenu.classList.remove('open');
+          navToggle.classList.remove('active');
+          navToggle.setAttribute('aria-expanded', 'false');
+        });
+      });
+
+      document.addEventListener('click', function (e) {
+        if (
+          navMenu.classList.contains('open') &&
+          !navMenu.contains(e.target) &&
+          !navToggle.contains(e.target)
+        ) {
+          navMenu.classList.remove('open');
+          navToggle.classList.remove('active');
+          navToggle.setAttribute('aria-expanded', 'false');
+        }
+      });
+
+      // Back to top
+      toTop.addEventListener('click', function () {
+        window.scrollTo({ top: 0, behavior: 'smooth' });
+      });
+
+      // Stagger delays
+      document.querySelectorAll('[data-stagger]').forEach(function (container) {
+        const kids = container.querySelectorAll('.reveal');
+        kids.forEach(function (el, i) {
+          el.style.transitionDelay = Math.min(i * 65, 420) + 'ms';
+        });
+      });
+
+      // Reveal on scroll
+      const revealEls = document.querySelectorAll('.reveal');
+      const prefersReduced = window.matchMedia('(prefers-reduced-motion: reduce)').matches;
+
+      if (prefersReduced || !('IntersectionObserver' in window)) {
+        revealEls.forEach(function (el) { el.classList.add('visible'); });
+      } else {
+        const io = new IntersectionObserver(function (entries) {
+          entries.forEach(function (entry) {
+            if (entry.isIntersecting) {
+              entry.target.classList.add('visible');
+              io.unobserve(entry.target);
+            }
+          });
+        }, { threshold: 0.08, rootMargin: '0px 0px -36px 0px' });
+
+        revealEls.forEach(function (el) { io.observe(el); });
+      }
+
+      // Dynamic year
+      if (yearEl) yearEl.textContent = new Date().getFullYear();
+
+      // Initial state
+      onScroll();
+    })();
+  </script>
+</body>
+</html>
